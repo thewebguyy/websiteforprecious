@@ -1,0 +1,23 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Product {
+  id          String   @id @default(cuid())
+  name        String
+  description String
+  price       Decimal
+  category    String
+  images      String[]
+  sizes       String[]
+  colors      String[]
+  stock       Int
+  model3d     String?  // URL to GLB file
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}

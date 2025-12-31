@@ -1,0 +1,18 @@
+[
+  {
+    "id": "TEE-01",
+    "name": "ARCHIVE_BOX_TEE_V1",
+    "price": 65.00,
+    "category": "TOPS",
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1000&auto=format&fit=crop",
+    "isNew": true
+  },
+  {
+    "id": "HD-01",
+    "name": "HEAVY_WEIGHT_HOODIE_04",
+    "price": 120.00,
+    "category": "OUTERWEAR",
+    "imageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=1000&auto=format&fit=crop",
+    "isNew": false
+  }
+]

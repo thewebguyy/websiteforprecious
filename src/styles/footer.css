@@ -1,0 +1,201 @@
+/* =================== THE ARCHIVE FOOTER =================== */
+
+.site-footer {
+  background-color: var(--cmuk-white);
+  border-top: 2px solid var(--cmuk-black); /* Strong brutalist line */
+  color: var(--cmuk-black);
+  margin-top: 120px;
+  width: 100%;
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* 1. NEWSLETTER / SYSTEM JOIN */
+.footer-top {
+  padding: 80px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.footer-heading {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 950;
+  font-style: italic;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  line-height: 0.9;
+}
+
+.newsletter-form {
+  display: flex;
+  max-width: 600px;
+  border-bottom: 2px solid var(--cmuk-black);
+  transition: border-color 0.3s ease;
+}
+
+.newsletter-form:focus-within {
+  border-color: #888;
+}
+
+.newsletter-form input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 20px 0;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  outline: none;
+  color: var(--cmuk-black);
+}
+
+.newsletter-form button {
+  background: none;
+  border: none;
+  font-size: 11px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  cursor: pointer;
+  padding: 0 20px;
+  transition: transform 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  transform: translateX(10px);
+}
+
+/* 2. MAIN FOOTER GRID */
+.footer-main {
+  padding: 80px 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 80px;
+}
+
+.footer-logo {
+  font-size: 2.5rem;
+  font-weight: 950;
+  letter-spacing: 0.3em;
+  margin-bottom: 25px;
+  line-height: 1;
+}
+
+.footer-bio {
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.8;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.6;
+  max-width: 300px;
+}
+
+.footer-label {
+  display: block;
+  font-size: 9px;
+  font-weight: 950;
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
+  color: #aaaaaa;
+  margin-bottom: 30px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: var(--cmuk-black);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: opacity 0.3s ease;
+}
+
+.footer-links a:hover {
+  opacity: 0.4;
+}
+
+/* 3. BOTTOM BAR - Legal & System Meta */
+.footer-bottom {
+  padding: 40px 0;
+  border-top: 1px solid #eeeeee;
+  font-size: 8px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+}
+
+.bottom-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.system-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background-color: #00ff00; /* System Active Green */
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(0, 255, 0, 0.5);
+}
+
+.timestamp {
+  color: #aaaaaa;
+}
+
+/* 4. RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  
+  .footer-heading {
+    font-size: 2.5rem;
+  }
+  
+  .bottom-flex {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .footer-top {
+    padding: 60px 0;
+  }
+}
